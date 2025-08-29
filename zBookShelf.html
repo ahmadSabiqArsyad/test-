@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookshelf App</title>
+  <link rel="stylesheet" href="zBookShelf.css" />
+</head>
+<body>
+    <h1>📚Bookshelf App</h1>
+
+    <form id="formInputBuku" autocomplete="off">
+        <input type="text" id="judul" placeholder="Masukkan Judul Buku" required/>
+        <input type="text" id="penulis" placeholder="Nama Penulis" required/>
+        <input type="number" id="tahun" placeholder="Tahun Terbit" min="1" max="2025" required/>
+
+        <label>
+            <input type="checkbox" id="isComplete"/>
+            Sudah dibaca?
+        </label>
+
+        <button type="submit" id="form-submit-btn">Tambahkan Buku</button>
+    </form>
+
+    <form id="cariJudul" autocomplete="off">
+        <input type="text" id="cariBuku" placeholder="Search Judul Buku"/>
+        <button id="searchBtn">Cari</button>
+    </form>
+
+    <div id="hasilPencarian"></div>
+
+    <div class="container">
+            <div>
+                <h2 >Belum dibaca</h2>
+                <div id="belumDibacaList"></div>
+                <div id="belumDibacaContainer"></div>
+            </div>
+
+            <div>
+                <h2>Sudah dibaca</h2>
+                <div id="sudahDibacaList"></div>
+                <div id="sudahDibacaContainer"> </div>
+            </div>
+    </div>  
+
+
+    <script src="zBookShelf.js"></script>
+</body>
+</html>
+       

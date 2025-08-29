@@ -1,0 +1,163 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: #EBE5C2;
+    padding: 20px;
+    color: #333;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #3f3d56;
+}
+
+form{
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input[type= "text"],
+input[type= "number"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+}   
+
+.tombol-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: flex-start;
+}
+
+button{
+    background: #A7C1A8;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: backround 0.2s ease;
+}
+
+button:hover{
+    background: #718d72;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+h2{
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 30px 0 10px;
+    color: #3A7D44;
+}
+
+#belumDibacaList,
+#sudahDibacaList{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.book-card{
+    background: #fff;
+    width: 600px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow:  0 3px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.book-card h3{
+    font-size: 1.3rem;
+    color: #111;
+}
+
+.book-card p{
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.book-card .actions{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.card-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tombol-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.ubah-btn{
+    border: none;
+    padding: 8px 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+.edit-btn{
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    padding: 8px 16px;
+    width: 102.64px;
+    margin: 3px;
+}
+
+.hapus-btn {
+    background-color: #da3523;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    width: 102.64px;
+    margin: 3px;
+}
+
+.hapus-btn:hover {
+    background-color: #ff1900;
+}
+
